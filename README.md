@@ -57,7 +57,6 @@ Follow these steps to set up your logging stack on Kubernetes:
 By following these steps and utilizing a Helm chart, you can set up effective log collection and visualization in your Kubernetes environment with minimal manual configuration.
 
 **Key Takeaway**
-
 Leveraging the combination of Helm charts with Loki, Grafana, and Promtail significantly enhances your logging infrastructure, making it easier to monitor, analyze, and debug your applications.
 
 **Conclusion**
